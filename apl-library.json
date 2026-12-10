@@ -3,7 +3,7 @@
  "package": "mpyq",
  "version": "1.0.0",
  "title": "مكتبة mpyq للغة APL",
- "description": "مكتبة mpyq للغة APL. كلمات عربية للغة APL تلف حزمة mpyq.",
+ "description": "قراءة أرشيفات MPQ بأسماء عربية: جداول الأرشيف وملفاته.",
  "entry": "mpyq_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
